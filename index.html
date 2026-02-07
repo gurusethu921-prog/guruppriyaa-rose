@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>For GURUPRIYAA 🌹</title>
+<style>
+body{
+  margin:0;
+  font-family:'Segoe UI',Arial;
+  overflow-x:hidden;
+  background:#0f0c29;
+  background:linear-gradient(120deg,#6a0dad,#9b59b6,#d7bde2);
+  animation:soft 10s ease infinite;
+}
+@keyframes soft{
+  0%{filter:hue-rotate(0deg)}
+  50%{filter:hue-rotate(20deg)}
+  100%{filter:hue-rotate(0deg)}
+}
+
+.glass{
+  max-width:700px;
+  margin:30px auto;
+  background:rgba(255,255,255,0.15);
+  backdrop-filter:blur(12px);
+  border:1px solid rgba(255,255,255,.3);
+  border-radius:24px;
+  padding:25px;
+  box-shadow:0 20px 40px rgba(0,0,0,.25);
+  color:#fff;
+}
+
+h1{
+  margin:5px;
+  letter-spacing:1px;
+  text-shadow:0 0 10px rgba(0,0,0,.3);
+}
+
+.sub{
+  opacity:.9;
+  margin-bottom:10px;
+}
+
+.photo{
+  width:220px;
+  height:220px;
+  margin:15px auto;
+  border-radius:22px;
+  border:4px solid rgba(255,255,255,.8);
+  background:url('our-photo.jpg') center/cover no-repeat;
+  box-shadow:0 0 20px rgba(255,0,100,.5);
+}
+
+button{
+  background:#8e44ad;                     /* purple color */
+  border:none;
+  padding:12px 22px;
+  color:white;
+  border-radius:30px;
+  cursor:pointer;
+  font-size:16px;
+  margin-top:10px;
+  box-shadow:0 0 12px rgba(155,89,182,.6); /* purple glow */
+
+
+}
+
+#letter{display:none;margin-top:15px;line-height:1.6;}
+#line{transition:0.5s;}
+
+.f{
+  position:fixed;
+  top:-40px;
+  animation:fall linear infinite;
+  pointer-events:none;
+}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg);}}
+.glow{box-shadow:0 0 15px #fff,0 0 25px #b366ff,0 0 35px #d7bde2;transition:.4s;}
+</style>
+</head>
+<body>
+
+<audio id="bgSong" loop>
+  Your browser does not support audio
+  <source src="muzhumathi.mp3" type="audio/mpeg" />
+</audio>
+
+<div class="glass">
+  <h1>For My Love, GURUPRIYAA 🌹</h1>
+  <div class="sub">From: SETHU RAJAN</div>
+
+  <div class="photo" title="Our Traditional Memory"></div>
+
+  <p>In your traditional beauty I found my forever home.</p>
+
+  <button onclick="openLetter()">Play Our Song & Read My Heart</button>
+
+  
+
+  <div id="letter">
+  <div style="display:flex;gap:20px;align-items:flex-start;">
+
+    <div style="flex:1;">
+      Guruppriyaa…<br/><br/>
+
+      the first time I saw you in that traditional look,<br/>
+      my heart decided its home.<br/><br/>
+
+      Nee en muzhumathi… my full moon 💜<br/><br/>
+
+      I may not be able to give you a real rose today,<br/>
+      but I built this little world only for you.<br/>
+      Every color here means how I feel about you.<br/>
+      You are my happiness, my safe place, my dream.<br/>
+      I love you more than these words can hold ❤️<br/><br/>
+
+      — Yours, Sethu
+    </div>
+
+    <div id="lyrics" style="flex:1;font-size:14px;opacity:.95;border-left:1px solid rgba(255,255,255,.3);padding-left:10px;"></div>
+
+  </div>
+</div>
+
+    <p style="margin-top:10px;font-style:italic;">
+      Nee en muzhumathi… my full moon 💜
+    </p>
+</div>
+</div>
+
+<script>
+function openLetter(){
+  const s = document.getElementById('bgSong');
+  s.play().catch(()=>{});
+
+  document.getElementById('letter').style.display='block';
+
+  // glowing border on button
+  document.querySelector('button').classList.add('glow');
+
+  showLyrics();
+}
+
+// show song lines one by one
+// Karaoke sync using your exact timestamps
+function showLyrics(){
+  const cues = [
+ {t:25, line:"முழுமதி அவளது முகமாகும்"},
+ {t:28, line:"மல்லிகை அவளது மணமாகும்"},
+ {t:31, line:"மின்னல்கள் அவளது விழியாகும்"},
+ {t:35, line:"மௌனங்கள் அவளது மொழியாகும்"},
+ {t:38, line:"மார்கழி மாதத்து பனித்துளி அவளது குரலாகும்"},
+ {t:45, line:"மகரந்த காட்டின் மான்குட்டி அவளது நடையாகும்"},
+ {t:51, line:"அவளை ஒரு நாள் நான் பார்த்தேன்"},
+ {t:54, line:"இதயம் கொடு என வரம் கேட்டேன்"},
+ {t:59, line:"அதை கொடுத்தாள் உடனே எடுத்தே சென்றுவிட்டாள்"},
+ {t:64, line:"ஓ ஹோ.. முழுமதி அவளது முகமாகும்"},
+ {t:70, line:"மல்லிகை அவளது மணமாகும்"},
+ {t:73, line:"மார்கழி மாதத்து பனித்துளி அவளது குரலாகும்"},
+ {t:80, line:"மகரந்த காட்டின் மான்குட்டி அவளது.. நடையாகும்"},
+ {t:115, line:"கால் தடமே பதியாத கடல்தீவு அவள்தானே"},
+ {t:122, line:"அதன் வாசனை மணலில் பூச்செடி ஆக நினைத்தேன்.."},
+ {t:129, line:"கேட்டதுமே மறக்காத மெல்லிசையும் அவள்தானே"},
+ {t:135, line:"அதன் பல்லவி சரணம் புரிந்தும் மௌனத்தில் நின்றேன்.."},
+ {t:142, line:"ஒரு கரையாக அவளிருக்க மறுகரையாக நானிருக்க"},
+ {t:149, line:"இடையில் தனிமை தளும்புதே நதியாய்.."},
+ {t:156, line:"கானல் நீரில் மீன் பிடிக்க கைகள் நினைத்தால் முடிந்திடுமா"},
+ {t:163, line:"நிகழ்காலம் நடுவே வேடிக்கை பார்க்கிறதே.."},
+ {t:169, line:"ஓ ஹோ.. முழுமதி அவளது முகமாகும்"},
+ {t:174, line:"மல்லிகை அவளது மணமாகும்"},
+ {t:177, line:"மார்கழி மாதத்து பனித்துளி அவளது குரலாகும்"},
+ {t:184, line:"மகரந்த காட்டின் மான்குட்டி அவளது.. நடையாகும்"},
+ {t:207, line:"அமைதியுடன் அவள் வந்தாள்"},
+ {t:210, line:"விரல்களை நான் பிடித்து கொண்டேன்"},
+ {t:214, line:"பல வானவில் பார்த்தே வழியில் தொடர்ந்தது பயணம்.."},
+ {t:221, line:"உறக்கம் வந்தே தலைகோத"},
+ {t:224, line:"மரத்தடியில் இளைப்பாறி"},
+ {t:227, line:"கண் திறந்தேன் அவளும் இல்லை கசந்தது நிமிடம்.."},
+ {t:235, line:"அருகில் இருந்தாள் ஒருநிமிடம் தொலைவில் தெரிந்தாள் மறுநிமிடம்"},
+ {t:242, line:"கண்களில் மறையும் பொய்மான் போல் ஓடுகிறாள்…"},
+ {t:248, line:"அவளுக்கும் எனக்கும் நடுவினிலே"},
+ {t:251, line:"திரையொன்று தெரிந்தது எதிரினிலே"},
+ {t:255, line:"முக மூடி அணிந்தால் முகங்கள் தெரிந்திடுமா.."},
+ {t:261, line:"ஓ ஹோ.. முழுமதி அவளது முகமாகும்"},
+ {t:266, line:"மல்லிகை அவளது மணமாகும்"},
+ {t:270, line:"மார்கழி மாதத்து பனித்துளி அவளது குரலாகும்"},
+ {t:277, line:"மகரந்த காட்டின் மான்குட்டி அவளது.. நடையாகும்"}
+  ];
+
+  const audio = document.getElementById('bgSong');
+  const box = document.getElementById('lyrics');
+  box.innerHTML = '';
+
+  audio.ontimeupdate = ()=>{
+    const time = Math.floor(audio.currentTime);
+
+    // find the cue that should be visible at this moment
+    const cue = cues.find(c=>c.t === time);
+
+    if(cue && !cue.shown){
+
+      // fade previous lines
+      const old = box.querySelectorAll('.line');
+      old.forEach(l=>l.style.opacity='0.4');
+
+      const div = document.createElement('div');
+      div.className='line';
+      div.style.transition='0.5s';
+      box.appendChild(div);
+
+      // --- WORD BY WORD TYPING ---
+      // --- CHARACTER BY CHARACTER WITH WORD HIGHLIGHT ---
+      const chars = cue.line.split('');
+      let c = 0;
+
+      const typer = setInterval(()=>{
+        div.innerHTML = '';
+
+        // build text with current word highlighted
+        const currentText = chars.slice(0, c+1).join('');
+        const parts = currentText.split(' ');
+
+        div.innerHTML = parts.map((p, i)=>{
+          if(i === parts.length-1){
+            return '<span style="color:#fff;font-weight:bold;text-shadow:0 0 8px #d7bde2;">'+p+'</span>';
+          }
+          return p;
+        }).join(' ');
+
+        c++;
+        if(c >= chars.length) clearInterval(typer);
+      }, 70);
+
+      cue.shown = true;
+      box.scrollTop = box.scrollHeight;
+    }
+
+    // when song ends clear everything
+    if(audio.currentTime >= 287){
+      box.innerHTML='';
+    }
+  };
+}
+
+const icons=['💜'];
+for(let i=0;i<40;i++){
+ const d=document.createElement('div');
+ d.className='f';
+ d.textContent=icons[Math.floor(Math.random()*icons.length)];
+ d.style.left=Math.random()*100+'vw';
+ d.style.fontSize=(14+Math.random()*18)+'px';
+ d.style.animationDuration=(6+Math.random()*6)+'s';
+ document.body.appendChild(d);
+}
+</script>
+
+</body>
+</html>
